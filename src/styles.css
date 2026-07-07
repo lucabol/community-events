@@ -86,7 +86,6 @@ select {
   border: 1px solid #e5e7eb;
   border-radius: 22px;
   box-shadow: 0 12px 30px rgb(15 23 42 / 7%);
-  cursor: pointer;
   padding: 24px;
 }
 
@@ -113,6 +112,78 @@ select {
 .event-card dd {
   margin: 0;
   text-align: right;
+}
+
+.event-actions,
+.form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-start;
+  margin-top: 20px;
+}
+
+button {
+  background: #0f766e;
+  border: 0;
+  border-radius: 999px;
+  color: white;
+  cursor: pointer;
+  font-weight: 800;
+  padding: 10px 16px;
+}
+
+button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.availability-note,
+.form-error {
+  color: #b45309;
+  font-weight: 700;
+}
+
+.rsvp-form,
+.status-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgb(15 23 42 / 7%);
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.rsvp-form {
+  display: grid;
+  gap: 14px;
+}
+
+.rsvp-form h3 {
+  margin: 0;
+}
+
+.rsvp-form label {
+  display: grid;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.rsvp-form input {
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.status-card {
+  margin: 0 24px 32px;
+}
+
+.status-card-error {
+  border-color: #fca5a5;
+}
+
+.status-card-error h2 {
+  margin-top: 0;
 }
 
 @media (max-width: 760px) {

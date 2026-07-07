@@ -11,6 +11,12 @@ export function filterEvents(
   filters: EventFilters
 ): CommunityEvent[] {
   const normalizedQuery = filters.query.trim().toLowerCase();
+  const now = new Date();
+  const today = new Date(
+    now.getFullYear(),
+    now.getMonth(),
+    now.getDate()
+  ).getTime();
 
   return events.filter((event) => {
     const matchesQuery =
@@ -23,7 +29,7 @@ export function filterEvents(
 
     const matchesDate =
       filters.dateMode === "all" ||
-      new Date(event.date).getDate() >= new Date().getDate();
+      new Date(event.date).getTime() >= today;
 
     return matchesQuery && matchesCategory && matchesDate;
   });
